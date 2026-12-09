@@ -11,12 +11,13 @@
   background-color: blue;
   color: white;
   padding: 10px 20px;
+  border-radius: 10px;
 }
         </style>
 </head>
 <body>
-    <h1>DEV OOPS <i class="fas fa-search fa-fade"></i></h1>
-    <h1>DEV OOPS <i class="fa-light fa-thumbs-up fa-bounce"></i></h1>
+    <h1>DEV <i>OOPS</i> <i class="fas fa-search fa-fade"></i></h1>
+    <h1>DEV <i>OOPS</i> <i class="fa-light fa-thumbs-up fa-bounce"></i></h1>
     <p id="change">Lorem ipsum dolor sit amet.<i class="fas fa-search fa-bounce"></i></p>
      
 <button type="button" id="clickMe" onclick="document.getElementById('change').innerHTML=('hello World')">click Me!</button>
@@ -27,7 +28,19 @@
 <p id="demo">dev OOPS</p>
 
 <script>
- document.getElementById("demo").innerHTML = "<b>baunatalks<b>";
+ document.getElementById("demo").innerHTML = "<b>bauna <i>talks</i><b>";
+</script>
+<p id="message">dev OOPS</p>
+
+<script>
+  document.getElementById("message").textContent ="madbauna";
+</script>
+<script>
+    let name = "SAKSHAM";
+    let age = 18;
+
+    console.log(name);
+    console.log(age);
 </script>
 
 </html>
